@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Uploaded files
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Environment
+.env
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
